@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: vector-sandbox
+
+  datasource:
+    url: jdbc:h2:mem:test
+    password: test
+    username: test
+    driver-class-name: org.h2.Driver
+
+  flyway:
+    enabled: false
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+
+open-ai:
+  api-key: ${OPENAI_API_KEY:test}
